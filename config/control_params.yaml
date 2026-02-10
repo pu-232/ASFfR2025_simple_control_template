@@ -1,0 +1,23 @@
+# ============================================
+# TODO: Configure parameters for the nodes
+# ============================================
+# 5C: CONFIGURATION
+# Students: Fill in appropriate parameter values
+
+# TODO: Configure PID gains for loop controller
+# Hint: The node name is 'loop_controller'
+# Required parameters: kp, ki, kd
+# Example values: kp could be 50.0, ki could be 0.1, kd could be 0.05
+loop_controller:
+  ros__parameters:
+    kp:   # TODO: Set proportional gain
+    ki:   # TODO: Set integral gain
+    kd:   # TODO: Set derivative gain
+
+# TODO: Configure mission waypoints for supervisor
+# Hint: The node name is 'supervisor'
+# Required parameter: waypoints (list of doubles)
+# Example: [0.0, 3.0, 7.0, 10.0, 5.0, 0.0]
+supervisor:
+  ros__parameters:
+    waypoints:   # TODO: Set list of target positions
